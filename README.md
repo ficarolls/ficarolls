@@ -6,11 +6,7 @@ I'm an engineer with over seven years in the industry. I worked on Assassin's Cr
 
 ## What I'm building
 
-**[Ruin Isle](https://github.com/ficarolls/ruin-isle)**, a 3D adventure that runs in a browser, on Three.js. The scene above is from it.
-
-- The rules of the game know nothing about the picture. They run at 60 fixed steps a second, so bots can play it and a saved run replays the same way.
-- Python scripts build the ruins in Blender. The land, grass, trees, sky and sea are code.
-- On an iPhone it went from 11.9% missed frames to 0.17%. [Here's how I found the cause](https://buildthisgame.com/threejs-iphone-dropped-frames).
+**[Ruin Isle](https://github.com/ficarolls/ruin-isle)**: a small 3D adventure in the browser about a hero with a sword on an island of old ruins.
 
 ## What I've made
 
