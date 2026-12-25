@@ -8,21 +8,21 @@ The scene above is from Ruin Isle, the game I'm making now. I'm also making a co
 
 ## Play something
 
-Pick a picture to open it. Nothing to install.
+Pick a picture: watch the short film, then play with the demo in your browser. Nothing to install.
 
 <p>
-  <a href="https://ficarolls.github.io/pipe-to-submarine/"><img src="img/submarine.webp" width="49%" alt="Take a submarine apart: pull out its parts, then dive to 400 meters"></a>
-  <a href="https://ficarolls.github.io/bjj-armbar/"><img src="img/armbar.webp" width="49%" alt="Armbar: a 3D jiu-jitsu lesson where you can pull every limb"></a>
-  <a href="https://ficarolls.github.io/sicilian-defense/"><img src="img/sicilian.webp" width="49%" alt="Sicilian Defense: a 56-second chess lesson on a 3D board"></a>
-  <a href="https://ficarolls.github.io/alexander-the-great/"><img src="img/alexander.webp" width="49%" alt="Alexander the Great: march his army from Greece to India in 12 scenes"></a>
+  <a href="https://buildthisgame.com/demos/bjj-armbar"><img src="img/armbar.webp" width="49%" alt="Armbar: a 3D jiu-jitsu lesson where you can pull every limb"></a>
+  <a href="https://buildthisgame.com/demos/pipe-to-submarine"><img src="img/submarine.webp" width="49%" alt="Take a submarine apart: pull out its parts, then dive to 400 meters"></a>
+  <a href="https://buildthisgame.com/demos/alexander-the-great"><img src="img/alexander.webp" width="49%" alt="Alexander the Great: march his army from Greece to India in 12 scenes"></a>
+  <a href="https://buildthisgame.com/demos/sicilian-defense"><img src="img/sicilian.webp" width="49%" alt="Sicilian Defense: a 56-second chess lesson on a 3D board"></a>
 </p>
 
-Code: [submarine](https://github.com/ficarolls/pipe-to-submarine), [armbar](https://github.com/ficarolls/bjj-armbar), [chess](https://github.com/ficarolls/sicilian-defense), [Alexander](https://github.com/ficarolls/alexander-the-great)
+**[See all the demos](https://buildthisgame.com/demos)**
 
 ## Watch and read
 
-- **[Ride a giant sandworm](https://youtu.be/LXtRvw0h9fo)**: a browser game I built with AI, filmed.
-- **[Why a Three.js game drops frames on an iPhone](https://x.com/ficarolls/status/2134760924649271611)**: how I went from 11.9% missed frames to 0.17%.
+- **[Ride a giant sandworm](https://buildthisgame.com/demos/sandknell)**: watch the film, then play the game in your browser.
+- **[Why a Three.js game drops frames on an iPhone](https://buildthisgame.com/threejs-iphone-dropped-frames)**: how I went from 11.9% missed frames to 0.17%.
 
 ## Under the hood
 
