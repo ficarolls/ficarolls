@@ -6,19 +6,9 @@ I'm an engineer with over seven years in the industry. I worked on Assassin's Cr
 
 ## What I'm building
 
-**[Ruin Isle](https://github.com/ficarolls/ruin-isle)**: a small 3D adventure in the browser about a hero with a sword on an island of old ruins.
-
-## What I've made
-
-Small 3D things that run in a browser, built with AI:
-
-- **[Building the Duomo](https://buildthisgame.com/demos/florence-duomo-3d)**: Florence, its cathedral and the workers, all made from code.
-- **[Pipe to Submarine](https://buildthisgame.com/demos/pipe-to-submarine)**: a submarine that comes apart piece by piece, with no Blender.
-- **[The Fourier Transform](https://buildthisgame.com/demos/fourier)**: 15 chapters where you take a sound apart and build it back.
-- **[Sandknell](https://buildthisgame.com/demos/sandknell)**: a sandworm about 1 km long that you can ride.
-
-[All the demos](https://buildthisgame.com/demos)
+- **[Ruin Isle](https://github.com/ficarolls/ruin-isle)**: a small 3D adventure in the browser about a hero with a sword on an island of old ruins.
+- **[Learn to make games with AI](https://buildthisgame.com)**: a course. You start from an empty folder and finish with your own small game.
 
 ## Say hi
 
-[X](https://x.com/ficarolls), [YouTube](https://www.youtube.com/@ficarolls) or [LinkedIn](https://www.linkedin.com/in/aashara). I'm also making a course: [Learn to make games with AI](https://buildthisgame.com).
+[X](https://x.com/ficarolls), [YouTube](https://www.youtube.com/@ficarolls) or [LinkedIn](https://www.linkedin.com/in/aashara).
