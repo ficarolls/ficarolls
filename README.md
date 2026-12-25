@@ -2,7 +2,7 @@
   <a href="https://github.com/ficarolls/ruin-isle"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/hero-still.webp"><img src="img/hero.webp" width="100%" alt="Filip Crnobrnja. Behind the name, a hero in a red cape runs down a stone path through tall grass toward ruins by the sea."></picture></a>
 </p>
 
-I'm a game engineer with over seven years in the industry. I worked on Assassin's Creed at Ubisoft, then on Call of Duty, and led a gameplay team at Wargaming, the makers of World of Tanks. Most recently I was Head of Product at Sentifold. Now I ship my own products, built with AI.
+I'm an engineer with over seven years in the industry. I worked on Assassin's Creed at Ubisoft, then on Call of Duty, and led a gameplay team at Wargaming, the makers of World of Tanks. Most recently I was Head of Product at Sentifold. Now I ship my own products, built with AI.
 
 ## What I'm building
 
